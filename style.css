@@ -1,0 +1,9 @@
+body{
+  background-color: azure;
+}
+h1{
+  display: none;
+  color: red;
+  text-align: center;
+  font-size: 48px;
+}
